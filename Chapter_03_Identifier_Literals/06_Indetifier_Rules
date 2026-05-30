@@ -1,0 +1,9 @@
+var v=10;
+var ankit=hello;
+var ankit$dwivedi= hello;
+//var _ankit= how may I help you; starts with _ is also valid
+var ankit_dwivedi= hello;
+var 1ankit= hello; // starts with number is not valid
+var ankit dwivedi= hello; // space is not allowed in variable name
+var ankit2dwivedi= hello; // number is allowed but not at the beginning of variable name
+var ankit123 = Hi ;

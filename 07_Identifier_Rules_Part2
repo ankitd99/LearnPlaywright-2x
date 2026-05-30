@@ -1,0 +1,42 @@
+var name = "Ankit";
+
+// 1. Camel Case (first word lowercase, subsequent words capitalized)
+// Most commonly used in JavaScript for variables and functions
+var firstName = "Ankit";
+var lastName = "Dwivedi";
+var isUserLoggedIn = true;
+
+// 2. Snake Case (words separated by underscores, all lowercase)
+// Common in Python, also valid in JavaScript
+var first_name = "Ankit";
+var last_name = "Dwivedi";
+var is_user_logged_in = true;
+
+// 3. Pascal Case (every word starts with uppercase, no separators)
+// Typically used for class names and constructor functions
+var FirstName = "Ankit";
+var LastName = "Dwivedi";
+var UserAccountDetails = "Admin";
+
+// 4. Screaming Snake Case / Upper Snake Case (all uppercase with underscores)
+// Conventionally used for constants
+var MAX_SIZE = 100;
+var DATABASE_URL = "localhost";
+var PI_VALUE = 3.14159;
+
+// 5. Hungarian Notation (prefix indicates data type or scope)
+// Popular in older codebases and Win32 API; prefix denotes type
+var strName = "Ankit";          // str = string
+var nAge = 25;                  // n = number
+var bIsActive = true;           // b = boolean
+var arrNames = ["A", "B"];      // arr = array
+var objPerson = {};             // obj = object
+var fnCalculate = function(){}; // fn = function
+
+// 6. Kebab Case / Train Case (words separated by hyphens)
+// Note: NOT valid for JavaScript variable names (hyphens are interpreted as minus operators)
+// But commonly used in HTML/CSS class names and URLs
+// var first-name = "Ankit";  // This would cause a SyntaxError!
+// Valid usage examples in other contexts:
+// CSS class: .user-profile-card
+// URL slug: my-blog-post-title
